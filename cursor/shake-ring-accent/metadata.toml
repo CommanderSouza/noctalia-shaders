@@ -1,0 +1,11 @@
+publish = true
+name = "Shake Ring Accent"
+description = "Accent-coloured rings appear around the pointer after a shake."
+author = "Ricardo Souza"
+license = "MIT"
+notice_files = ["cursor/shake-ring-accent/LICENSE.txt"]
+uses = ["effects.cursor"]
+tags = ["geometric"]
+
+[requirements]
+features = ["preset-effects", "cursor-pointer-history"]

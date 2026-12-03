@@ -1,0 +1,6 @@
+# Merge into ~/.config/umbriel/config.toml, adjusting the include path.
+[include]
+files = ["shaders/community/border/accent-lightning-runner/effect.toml"]
+
+[effects]
+border = "accent-lightning-runner"

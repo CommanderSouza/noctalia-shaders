@@ -1,0 +1,11 @@
+publish = true
+name = "Accent Lightning Runner"
+description = "Accent-coloured lightning runs around the focused window border."
+author = "Ricardo Souza"
+license = "MIT"
+notice_files = ["border/accent-lightning-runner/LICENSE.txt"]
+uses = ["effects.border"]
+tags = ["glow"]
+
+[requirements]
+features = ["preset-effects"]

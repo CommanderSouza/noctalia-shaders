@@ -1,0 +1,5 @@
+[effects.preset."shake-ring-accent"]
+kind = "cursor"
+shader = "shader.glsl"
+palette = true
+radius = 64

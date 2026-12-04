@@ -27,3 +27,10 @@ does not make the installed plugin use it. Until that plugin supports another
 shader source, clone this repository to
 `~/.config/umbriel/shaders/community` and merge the effect examples into
 `~/.config/umbriel/config.toml` (or modify the plugin separately).
+
+## Credits
+
+Thanks to these open source projects:
+
+- [Community Umbriel shaders](https://github.com/noctalia-dev/community-umbriel-shaders) and Barrulus (MIT): both effects are adapted from its presets (Accent Runner and Accent Pulse for the border, Shake Locator and Cursor Ring for the cursor), and `tools/catalogue.py` from its catalogue generator. Their MIT notices are kept.
+- [Umbriel](https://github.com/noctalia-dev/umbriel) (MIT): the compositor these shaders run in.

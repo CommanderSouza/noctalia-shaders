@@ -28,6 +28,10 @@ shader source, clone this repository to
 `~/.config/umbriel/shaders/community` and merge the effect examples into
 `~/.config/umbriel/config.toml` (or modify the plugin separately).
 
+## License
+
+My changes, and the shaders as distributed here, are free software under the GNU General Public License, version 3 or (at your option) any later version. See [LICENSE](LICENSE). The upstream code each folder is based on keeps its MIT notice in that folder.
+
 ## Credits
 
 Thanks to these open source projects:
